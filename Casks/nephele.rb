@@ -1,6 +1,6 @@
 cask "nephele" do
-  version "0.1.1"
-  sha256 "9dc873c52dc7a9d1cb3b0248a59b24850cf69c41fb5f7c42249ff4361710e8cd"
+  version "0.1.2"
+  sha256 "86808a3ebc9f041e17e36885b40296b3bf41551fd961e7f920112b37ae0b90d5"
 
   url "https://github.com/Ol775/nephele/releases/download/v#{version}/Nephele-#{version}.dmg"
   name "Nephele"
